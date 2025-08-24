@@ -1,0 +1,93 @@
+[
+    {
+      "productId": "P101",
+      "category": "Phones & Tablets",
+      "productName": "iPhone 16 Pro Max",
+      "image": "https://www.zdnet.com/a/img/resize/90f6e5fe1ba09df72dacb4edf4590e4be1575445/2024/09/22/58c4c6e7-84d9-4fd2-9838-e962dc57ccc5/iphone-16-pro-outside-apple-store.jpg?auto=webp&width=1280",
+      "price": 1299,
+      "quantity": 10,
+      "description": "Latest Apple smartphone with A16 Bionic chip."
+    },
+    {
+      "productId": "P102",
+      "category": "Phones & Tablets",
+      "productName": "Samsung Galaxy S25 Ultra",
+      "image": "https://fs.npstatic.com/userfiles/7687254/image/Samsung_Galaxy_S24_Ultra/nextpit_Samsung_Galaxy_S24_Ultra_Display-w810h462.jpg",
+      "price": 799,
+      "quantity": 7,
+      "description": "High-performance tablet with S Pen support."
+    },
+    {
+      "productId": "P201",
+      "category": "Laptop",
+      "productName": "MacBook Air M4",
+      "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2024/12/01/e975d6302826d8c317d1e1654e6697161733056155696555_original.png?impolicy=abp_cdn&imwidth=1200&height=675",
+      "price": 1199,
+      "quantity": 5,
+      "description": "Lightweight MacBook with powerful M2 chip."
+    },
+    {
+      "productId": "P202",
+      "category": "Laptop",
+      "productName": "Asus zenbook 14",
+      "image": "https://cdn.mos.cms.futurecdn.net/7zCJryEN6MEfrxU5wsuWKB-1024-80.png.webp",
+      "price": 2499,
+      "quantity": 3,
+      "description": "Performance beast with M2 Max chip."
+    },
+    {
+      "productId": "P301",
+      "category": "Smart Watch",
+      "productName": "Apple Watch Series 9",
+      "image": "https://www.mobilebazar.com.bd/assets/img/Apple-Watch-Series-9.webp",
+      "price": 399,
+      "quantity": 15,
+      "description": "Health and fitness smartwatch with advanced features."
+    },
+    {
+      "productId": "P302",
+      "category": "Smart Watch",
+      "productName": "Samsung Galaxy Watch 6",
+      "image": "https://media.dcrainmaker.com/images/2023/08/P1099578_thumb.jpg",
+      "price": 299,
+      "quantity": 12,
+      "description": "Smartwatch with sleep tracking and long battery life."
+    },
+    {
+      "productId": "P401",
+      "category": "Headphones",
+      "productName": "Sony WH-1000XM5",
+      "image": "https://mobilebuzzbd.com/wp-content/uploads/2024/05/sony-wh-1000xm5-1-600x600.jpg",
+      "price": 349,
+      "quantity": 8,
+      "description": "Industry-leading noise cancellation headphones."
+    },
+    {
+      "productId": "P402",
+      "category": "Headphones",
+      "productName": "Apple AirPods Max",
+      "image": "https://diamu.com.bd/wp-content/uploads/2021/03/AirPods-Max-White-600x600.jpg.webp",
+      "price": 549,
+      "quantity": 6,
+      "description": "High-fidelity audio with spatial sound."
+    },
+    {
+      "productId": "P501",
+      "category": "Speakers",
+      "productName": "JBL Charge 5",
+      "image": "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw00f57470/JBL_CHARGE5_HERO_BLACK_0046_x1.png?sw=535&sh=535",
+      "price": 179,
+      "quantity": 14,
+      "description": "Portable waterproof Bluetooth speaker."
+    },
+    {
+      "productId": "P502",
+      "category": "Speakers",
+      "productName": "Bose SoundLink Revolve+",
+      "image": "https://dazzle.com.bd/_next/image?url=https%3A%2F%2Fdazzle.sgp1.cdn.digitaloceanspaces.com%2F15760%2FUntitled-design-(1).png&w=640&q=75",
+      "price": 299,
+      "quantity": 9,
+      "description": "360-degree sound with deep bass."
+    }
+  ]
+

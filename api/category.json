@@ -1,0 +1,27 @@
+[
+    {
+      "id": 1,
+      "category": "Phones & Tablets",
+      "category_icon": "fas fa-mobile-alt"
+    },
+    {
+      "id": 2,
+      "category": "Laptop",
+      "category_icon": "fas fa-laptop"
+    },
+    {
+      "id": 3,
+      "category": "Smart Watch",
+      "category_icon": "far fa-clock"
+    },
+    {
+      "id": 4,
+      "category": "Headphones",
+      "category_icon": "fas fa-headphones"
+    },
+    {
+      "id": 5,
+      "category": "Speakers",
+      "category_icon": "fas fa-volume-up"
+    }
+  ]

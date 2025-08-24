@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Ecom</title>
+
+</head>
+
+<body>
+  <header>
+
+    <!-- navbar -->
+    <section class="navbar">
+      <script src="/js/navbar.js"></script>
+    </section>
+
+    <!-- hero section -->
+    <section
+      class="px-3 lg:px-4 flex justify-center">
+      <div class="slider">
+        <div class="slides sm:max-w-xl md:max-w-4xl lg:max-w-5xl xl:max-w-7xl"> 
+          <img class="slide" src="/assets/slide1.jpg" alt="Image #1"> 
+          <img class="slide" src="/assets/slide2.jpg" alt="Image #2"> 
+          <img class="slide" src="/assets/slide3.jpg" alt="Image #3">
+        </div> 
+        
+        <button class="prev hidden md:block" onclick="prevSlide()"> <svg stroke="currentColor"
+            fill="currentColor" stroke-width="1.2" viewBox="0 0 512 512" class="w-3 sm:w-5" height="1em" width="1em"
+            xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M217.9 256L345 129c9.4-9.4 9.4-24.6 0-33.9-9.4-9.4-24.6-9.3-34 0L167 239c-9.1 9.1-9.3 23.7-.7 33.1L310.9 417c4.7 4.7 10.9 7 17 7s12.3-2.3 17-7c9.4-9.4 9.4-24.6 0-33.9L217.9 256z">
+            </path>
+          </svg></button> 
+          
+          <button class="next hidden md:block" onclick="nextSlide()"><svg stroke="currentColor"
+            fill="currentColor" stroke-width="1.2" viewBox="0 0 512 512" class="w-3 sm:w-5" height="1em" width="1em"
+            xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M294.1 256L167 129c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.3 34 0L345 239c9.1 9.1 9.3 23.7.7 33.1L201.1 417c-4.7 4.7-10.9 7-17 7s-12.3-2.3-17-7c-9.4-9.4-9.4-24.6 0-33.9l127-127.1z">
+            </path>
+          </svg>
+        </button>
+
+      </div>
+    </section>
+
+
+
+
+
+  </header>
+
+  <main>
+
+
+    <!-- Featured Container -->
+    <section class="py-10 container mx-auto">
+      <!-- Top Offer Section -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 px-5 gap-4">
+        <!-- Card 1 -->
+        <div class="bg-white p-6 rounded-md shadow text-left flex items-center justify-between">
+          <div class="space-y-8">
+            <p class="text-sm text-gray-500 uppercase mb-1">New Year Sale</p>
+            <h2 class="text-xl font-semibold leading-tight">Get And Extra 50% Off</h2>
+            <a href="/product.html" class="text-white px-4 py-2  mt-4 bg-black text-sm">Shop Now</a>
+          </div>
+          <img src="/assets/laptop-CT_LaLd8.png" alt="Laptop" class="mt-4 w-48 mx-auto" />
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-6 rounded-md shadow text-left flex items-center justify-between">
+          <div class="space-y-8">
+            <p class="text-sm text-gray-500 uppercase mb-1">New Year Sale</p>
+            <h2 class="text-xl font-semibold leading-tight">40% discount on speakers</h2>
+            <a href="/product.html" class="text-white px-4 py-2  mt-4 bg-black text-sm">Shop Now</a>
+          </div>
+          <img src="/assets/headphoneEcom-Cx8W04La.png" alt="Laptop" class="mt-4 w-48 mx-auto" />
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-6 rounded-md shadow text-left flex items-center justify-between">
+          <div class="space-y-8">
+            <p class="text-sm text-gray-500 uppercase mb-1">New Year Sale</p>
+            <h2 class="text-xl font-semibold leading-tight">get and extra 50% off</h2>
+            <a href="/product.html" class="text-white px-4 py-2  mt-4 bg-black text-sm">Shop Now</a>
+          </div>
+          <img src="/assets/mobiles-BWFz1yVQ.png" alt="Laptop" class="mt-4 w-48 mx-auto" />
+        </div>
+      </div>
+
+      <!-- Feature Icons -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 mt-12 text-center">
+        <!-- Shipping -->
+        <div class="flex flex-col items-center">
+          <i class="fas fa-truck bg-black text-white px-4 py-2 rounded-xl text-2xl mb-2"></i>
+          <h4 class="font-medium">Worldwide Shipping</h4>
+          <p class="text-sm text-gray-500">Order Above $100</p>
+        </div>
+        <!-- Return -->
+        <div class="flex flex-col items-center">
+          <i class="fas fa-rotate-left bg-black text-white px-4 py-2 rounded-xl text-2xl mb-2"></i>
+          <h4 class="font-medium">Easy 30 Day Returns</h4>
+          <p class="text-sm text-gray-500">Back Returns In 7 Days</p>
+        </div>
+        <!-- Money Back -->
+        <div class="flex flex-col items-center">
+          <i class="fas fa-dollar-sign bg-black text-white px-4 py-2 rounded-xl text-2xl mb-2"></i>
+          <h4 class="font-medium">Money Back Guarantee</h4>
+          <p class="text-sm text-gray-500">Guarantee With In 30-Days</p>
+        </div>
+        <!-- Support -->
+        <div class="flex flex-col items-center">
+          <i class="fas fa-headset bg-black text-white px-4 py-2 rounded-xl text-2xl mb-2"></i>
+          <h4 class="font-medium">Easy Online Support</h4>
+          <p class="text-sm text-gray-500">24/7 Any Time Support</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- category -->
+    <section class="py-12 md:py-16">
+      <div class="container  mx-auto px-4">
+        <div class="text-center mb-10 md:mb-12">
+          <h2 class="text-2xl md:text-3xl">
+            FEATURED CATEGORIES
+          </h2>
+          <p class="text-sm md:text-base mt-2">
+            Get your desired product from featured category
+          </p>
+        </div>
+
+        <div id="category_container"
+          class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 md:gap-5 text-center">
+          <!-- dynamically category created -->
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Best Deal Products -->
+    <section class="container mx-auto my-20">
+      <h2 class="text-3xl mb-10 text-center">Best Deal Products</h2>
+
+      <!-- card container -->
+      <div id="card_container" class="flex flex-wrap gap-10 justify-center items-center gap-y-8">
+        <!-- card are added dynamacllay -->
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <section class="footer">
+    <script src="/js/footer.js"></script>
+  </section>
+
+
+  <!-- modal content -->
+  <div id="modalContainer">
+    <div id="modalContent">
+      <div>
+        <button onclick="closeModal()" id="closeBtn" class="absolute right-3 top-2 text-xl cursor-pointer">x</button>
+      </div>
+
+      <div id="modalContentBox">
+
+        <!-- dynamic -->
+      </div>
+
+
+
+    </div>
+  </div>
+
+  <!-- scripts -->
+  <script src="/js/main.js"></script>
+  <script src="/js/showToast.js"></script>
+  <script src="/js/activeNav.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- navbar -->
+  <section class="navbar">
+    <script src="/js/navbar.js"></script>
+    </section> 
+
+
+    <!-- product Container -->
+  <section class="container mx-auto my-20">
+    <h2 class="text-3xl mb-10 text-center">Best Deal Products</h2>
+  
+    <!-- card container -->
+    <div id="card_container" class="flex flex-wrap gap-10 justify-center items-center gap-y-8">
+      <!-- card are added dynamacllay -->
+  
+  
+  
+  
+    </div>
+  </section>
+
+  <!-- footer -->
+  <section class="footer">
+    <script src="/js/footer.js"></script>
+    </section>
+
+    <!-- modal content -->
+    <div id="modalContainer">
+      <div id="modalContent">
+        <div>
+          <button onclick="closeModal()" id="closeBtn" class="absolute right-3 top-2 text-xl cursor-pointer">x</button>
+        </div>
+    
+        <div id="modalContentBox">
+    
+          <!-- dynamic -->
+        </div>
+    
+    
+    
+      </div>
+    </div>
+
+
+  <script src="/js/product.js"></script>
+  <script src="/js/showToast.js"></script>
+  <script src="/js/activeNav.js"></script>
+  <script src="/js/addToCart.js"></script>
+  <script src="/js/showModal.js"></script>
+  <script src="/js/createCard.js"></script>
+  <script src="/js/quantityUpdate.js"></script>
+</body>
+</html>
